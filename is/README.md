@@ -9,6 +9,7 @@ ITMO{sql_injection_to_unsigned_jwt_admin}
 ![Admin area with flag](admin_flag.png)
 
 ---
+## Студент Якимов Даниил, M4106
 
 ## Разведка
 
